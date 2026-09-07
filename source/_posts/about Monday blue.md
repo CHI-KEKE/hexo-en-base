@@ -1,3 +1,7 @@
+---
+title: About Monday Blue
+---
+
 
 I honestly feel like I need a moitvation to get back to work.
 
